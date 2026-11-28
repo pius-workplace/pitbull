@@ -40,7 +40,7 @@ export function FacilitiesSection() {
 
           <div className="facilities__tiles">
             <Reveal className="facility-tile facility-tile--tall" variant="clip">
-              <Image src={imagery.equipment} alt="Strength equipment in detail" fill sizes="(max-width: 760px) 50vw, 24vw" />
+              <Image src={imagery.facilityEquipment} alt="Indoor training floor with weight machines and workout equipment" fill sizes="(max-width: 760px) 50vw, 24vw" />
             </Reveal>
             <Reveal className="facility-tile facility-tile--wide" variant="clip" delay={0.08}>
               <Image src={imagery.gymDark} alt="Interior of the training space" fill sizes="(max-width: 760px) 50vw, 34vw" />

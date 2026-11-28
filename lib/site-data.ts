@@ -30,7 +30,9 @@ export const imagery = {
   floorWide: photo('photo-1571902943202-507ec2618e8f', 2000),
   floorDetail: photo('photo-1594381898411-846e7d193883', 1200),
   floorAtmosphere: photo('photo-1596357395217-80de13130e92', 1400),
-  equipment: photo('photo-1584735175315-9d5df23860e6', 1400),
+  // Locally hosted, Pexels-licensed photography replacing the former shoe images.
+  galleryAthlete: '/images/gallery-athlete.jpg', // Pexels photo 32695888
+  facilityEquipment: '/images/facility-equipment.jpg', // Pexels photo 29526372
   discipline: photo('photo-1538805060514-97d9cc17730c', 1600),
   progress: photo('photo-1571019614242-c5c5dee9f50b', 1600),
   athlete: photo('photo-1581009146145-b5ef050c2e1e', 1600),
@@ -575,7 +577,7 @@ export const galleryImages: GalleryImage[] = [
   { src: imagery.rack, alt: 'Free weights arranged on a gym rack', category: 'The space', ratio: 'landscape' },
   { src: imagery.group, alt: 'Group training class working together', category: 'Training', ratio: 'landscape' },
   { src: imagery.gymDark, alt: 'Moody interior of a training space', category: 'Atmosphere', ratio: 'square' },
-  { src: imagery.equipment, alt: 'Strength training equipment in detail', category: 'The space', ratio: 'portrait' },
+  { src: imagery.galleryAthlete, alt: 'Athlete lifting dumbbells during a gym strength session', category: 'Training', ratio: 'portrait' },
   { src: imagery.boxing, alt: 'Boxing training in progress', category: 'Training', ratio: 'tall' },
   { src: imagery.floorLines, alt: 'Training floor captured from a low angle', category: 'Atmosphere', ratio: 'landscape' },
 ];
